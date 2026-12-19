@@ -1,0 +1,39 @@
+{
+  "name": "auraos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test:security": "node tests/security-hardening.mjs",
+    "test:remediation": "node tests/remediation-tests.mjs",
+    "test:phase03": "node tests/phase03-tests.mjs",
+    "test:phase04": "node tests/phase04-tests.mjs",
+    "test:phase05": "node tests/phase05-tests.mjs",
+    "test:phase06": "node tests/phase06-tests.mjs",
+    "test:phase06-hardening": "node tests/phase06-hardening-tests.mjs",
+    "test:phase07": "node tests/phase07-tests.mjs",
+    "test:phase08": "node tests/phase08-tests.mjs"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "^11.27.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.2.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}

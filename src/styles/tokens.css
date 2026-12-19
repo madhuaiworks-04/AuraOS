@@ -1,0 +1,122 @@
+/* ==========================================================================
+   AuraOS Design System Tokens — Premium Dark Navy + Orange
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  /* Official AuraOS Brand Tokens */
+  --background: #0B0F14;
+  --sidebar: #141B24;
+  --surface: #1D2733;
+  --surface-hover: #253140;
+  --primary: #F5822A;
+  --primary-hover: #E8731B;
+  --text-primary: #F4F6F8;
+  --text-secondary: #9AA6B2;
+  --border: #293442;
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --info: #3B82F6;
+  --progress: #A78BFA;
+
+  /* Compatibility Aliases for Existing Modules */
+  --aura-vampire-black: #0B0F14;
+  --aura-gunmetal: #1D2733;
+  --aura-walnut-brown: #E8731B;
+  --aura-khaki-brown: #F5822A;
+  --aura-white-coffee: #F4F6F8;
+  --aura-champagne-gold: #F5822A;
+  --aura-white: #FFFFFF;
+
+  /* Typography (Inter Enterprise System) */
+  --font-sans: var(--font-inter), 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-brand: var(--font-sans);
+
+  /* Semantic Status Colours */
+  --status-success: #22C55E;
+  --status-success-bg: rgba(34, 197, 94, 0.14);
+  --status-success-border: rgba(34, 197, 94, 0.30);
+
+  --status-pending: #F59E0B;
+  --status-pending-bg: rgba(245, 158, 11, 0.14);
+  --status-pending-border: rgba(245, 158, 11, 0.30);
+
+  --status-overdue: #EF4444;
+  --status-overdue-bg: rgba(239, 68, 68, 0.14);
+  --status-overdue-border: rgba(239, 68, 68, 0.30);
+
+  --status-info: #3B82F6;
+  --status-info-bg: rgba(59, 130, 246, 0.14);
+  --status-info-border: rgba(59, 130, 246, 0.30);
+
+  --status-marketing: #A78BFA;
+  --status-marketing-bg: rgba(167, 139, 250, 0.14);
+  --status-marketing-border: rgba(167, 139, 250, 0.30);
+
+  --status-finance: #22C55E;
+  --status-finance-bg: rgba(34, 197, 94, 0.14);
+  --status-finance-border: rgba(34, 197, 94, 0.30);
+
+  /* Dark Navy Workspace Surfaces (Default) */
+  --bg-workspace: var(--background);
+  --bg-card: var(--surface);
+  --bg-card-subtle: #141B24;
+  --bg-topbar: rgba(20, 27, 36, 0.90);
+  --bg-input: #0B0F14;
+  --bg-hover: var(--surface-hover);
+
+  /* Sidebar (Always Dark Navy) */
+  --bg-sidebar: var(--sidebar);
+  --bg-sidebar-hover: var(--surface-hover);
+  --bg-sidebar-active: rgba(245, 130, 42, 0.14);
+  --text-sidebar: var(--text-primary);
+  --text-sidebar-muted: var(--text-secondary);
+  --border-sidebar: var(--border);
+
+  /* Text Tokens */
+  --text-muted: var(--text-secondary);
+
+  /* Accent & Action Tokens */
+  --accent-primary: var(--primary);
+  --accent-primary-hover: var(--primary-hover);
+  --accent-primary-text: #FFFFFF;
+  --accent-secondary: var(--surface-hover);
+  --accent-highlight: var(--primary);
+
+  /* Border & Elevation */
+  --border-subtle: var(--border);
+  --border-strong: #364456;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 20px rgba(0, 0, 0, 0.22);
+  --shadow-elevated: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme='light'] {
+  --background: #F4F6F8;
+  --surface: #FFFFFF;
+  --surface-hover: #EEF2F6;
+  --text-primary: #0B0F14;
+  --text-secondary: #4B5563;
+  --border: #E2E8F0;
+
+  --bg-workspace: var(--background);
+  --bg-card: var(--surface);
+  --bg-card-subtle: #F8FAFC;
+  --bg-topbar: rgba(255, 255, 255, 0.92);
+  --bg-input: #FFFFFF;
+  --bg-hover: var(--surface-hover);
+  --text-muted: #64748B;
+
+  /* Keep Sidebar Dark Navy in Light Mode */
+  --bg-sidebar: #141B24;
+  --bg-sidebar-hover: #253140;
+  --bg-sidebar-active: rgba(245, 130, 42, 0.16);
+  --text-sidebar: #F4F6F8;
+  --text-sidebar-muted: #9AA6B2;
+  --border-sidebar: #293442;
+
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.05), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --shadow-elevated: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
